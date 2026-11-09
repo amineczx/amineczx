@@ -88,10 +88,10 @@ Création d'une plateforme de location de véhicules digitalisant le parcours cl
 ## 🏆 Certifications
 
 - 🥇 Oracle Certified Professional: Java SE 17 Developer — *Oracle, Sept 2026*
-- 🥈 Agile Project Management — *Google, Mai 2026*
-- 🥉 React Native & React Basics — *Meta, Déc 2025*
-- 🎖️ Python for Data Science and AI — *IBM, Avr 2025*
-- 🎖️ The Unix Workbench — *Johns Hopkins, Déc 2024*
+- 🥈 Agile Project Management | *Google, Mai 2026*
+- 🥉 React Native & React Basics | *Meta, Déc 2025*
+- 🎖️ Python for Data Science and AI | *IBM, Avr 2025*
+- 🎖️ The Unix Workbench | *Johns Hopkins, Déc 2024*
 
 <br>
 
