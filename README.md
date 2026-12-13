@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0D1117,100:21262D&height=260&section=header&text=Mohamed%20Amine%20Bahadi&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=%C3%80%20la%20recherche%20d%27un%20PFE%20depuis%20f%C3%A9vrier%202026&descSize=22&descAlignY=58" width="100%" alt="Mohamed Amine Bahadi, à la recherche d'un PFE depuis février 2026">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0D1117,100:21262D&height=260&section=header&text=Mohamed%20Amine%20Bahadi&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=%C3%80%20la%20recherche%20d%27un%20PFE%20de%206%20mois%20%C3%A0%20partir%20de%20f%C3%A9vrier%202027&descSize=22&descAlignY=58" width="100%" alt="Mohamed Amine Bahadi, à la recherche d'un PFE de 6 mois à partir de février 2027">
 
-<a href="https://www.linkedin.com/in/mohamed-amine-bahadi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:bahadiamine1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://github.com/amineczx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://mohamedaminebahadi.github.io"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/mohamed-amine-bahadi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:bahadiamine1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://github.com/amineczx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
 
 ## Qui suis je ?
 
-Je m'appelle Mohamed Amine et je suis en 5ème année de génie logiciel à l'**EMSI Rabat**. Je développe des applications complètes, avec une préférence pour le **backend** en **Java et Spring Boot** : concevoir une API claire, organiser les données et faire en sorte que tout reste fiable quand plusieurs personnes l'utilisent en même temps.
+Je m'appelle Mohamed Amine et je suis en 5ème année de génie logiciel à l'**EMSI Rabat**. Je suis développeur **Java et Spring Boot**, côté **backend** : concevoir une API claire, organiser les données et faire en sorte que tout reste fiable quand plusieurs personnes l'utilisent en même temps.
 
-À travers trois stages chez NETINOV et PROXISOFT, j'ai travaillé avec Spring Boot, Python et Symfony. Je suis certifié **Oracle Java SE 17 Developer** et je cherche un PFE de **6 mois**, avec possibilité de préembauche.
+À travers trois stages chez NETINOV et PROXISOFT, j'ai travaillé avec Spring Boot, Python et Symfony. Je suis certifié **Oracle Java SE 17 Developer** et je cherche un PFE de **6 mois** à partir de **février 2027**, avec possibilité de préembauche. Mon parcours et mes projets sont présentés sur **[mon portfolio](https://mohamedaminebahadi.github.io)**.
 
 ## Mes projets
 
@@ -80,8 +80,8 @@ Je m'appelle Mohamed Amine et je suis en 5ème année de génie logiciel à l'**
 ## Mes stages
 
 <table>
-<tr><td align="center"><b>NETINOV</b><br><sub>Juillet à août 2026</sub></td><td><b>Stagiaire développeur backend</b><br>Plateforme web qui centralise les demandes de ressources, avec Spring Boot.</td></tr>
-<tr><td align="center"><b>NETINOV</b><br><sub>Juillet à août 2025</sub></td><td><b>Stagiaire développeur Python et automatisation</b><br>Chatbot sur plusieurs canaux et automatisation des processus avec n8n.</td></tr>
+<tr><td align="center"><b>NETINOV</b><br><sub>Juillet à septembre 2026</sub></td><td><b>Stagiaire développeur backend</b><br>Plateforme web qui centralise les demandes de ressources, avec Spring Boot et Angular.</td></tr>
+<tr><td align="center"><b>NETINOV</b><br><sub>Juillet à septembre 2025</sub></td><td><b>Stagiaire développeur Python et automatisation</b><br>Chatbot sur plusieurs canaux et automatisation des processus avec n8n.</td></tr>
 <tr><td align="center"><b>PROXISOFT</b><br><sub>Avril à mai 2024</sub></td><td><b>Stagiaire développeur Symfony</b><br>Plateforme de location de véhicules couvrant le parcours du client.</td></tr>
 </table>
 
@@ -92,6 +92,7 @@ Je m'appelle Mohamed Amine et je suis en 5ème année de génie logiciel à l'**
 <tr><td><b>Google</b></td><td>Agile Project Management</td><td>Mai 2026</td></tr>
 <tr><td><b>Meta</b></td><td>React Native & React Basics</td><td>Décembre 2025</td></tr>
 <tr><td><b>IBM</b></td><td>Python for Data Science and AI</td><td>Avril 2025</td></tr>
+<tr><td><b>HKUST</b></td><td>Software Design and Project Management</td><td>Avril 2025</td></tr>
 <tr><td><b>Johns Hopkins</b></td><td>The Unix Workbench</td><td>Décembre 2024</td></tr>
 </table>
 
